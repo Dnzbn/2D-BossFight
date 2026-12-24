@@ -6,3 +6,5 @@ Minions  - "Flying Eye" + projectile from "Monsters Creatures Fantasy" by LuizMe
 Background (parallax) - "Free Pixel Art Forest" by Eder Muniz (edermunizz.itch.io/free-pixel-art-forest)
 Music    - "Battle Theme A" by cynicmusic (opengameart.org/content/battle-theme-a) - CC0
 Particles - "Cartoon FX Remaster Free" by Jean Moreno (JMO), Unity Asset Store
+
+Scripts, animator setup and scene - made by me
