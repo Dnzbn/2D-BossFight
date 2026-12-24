@@ -1,0 +1,8 @@
+Asset credits (all free assets)
+
+Player   - "Fantasy Warrior" by LuizMelo (luizmelo.itch.io/fantasy-warrior) - CC0
+Boss     - "Evil Wizard 2" by LuizMelo (luizmelo.itch.io/evil-wizard-2)
+Minions  - "Flying Eye" + projectile from "Monsters Creatures Fantasy" by LuizMelo (luizmelo.itch.io/monsters-creatures-fantasy)
+Background (parallax) - "Free Pixel Art Forest" by Eder Muniz (edermunizz.itch.io/free-pixel-art-forest)
+Music    - "Battle Theme A" by cynicmusic (opengameart.org/content/battle-theme-a) - CC0
+Particles - "Cartoon FX Remaster Free" by Jean Moreno (JMO), Unity Asset Store
